@@ -1,0 +1,19 @@
+# Visual Studio 缓存和生成文件
+.vs/
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.suo
+*.user
+
+# 其他临时文件
+*.log
+UpgradeLog*.XML
+
+# 你的数据文件（可选：不上传真实用户数据）
+users.txt
